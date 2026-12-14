@@ -1,0 +1,6 @@
+{
+  "name": "EduFlow",
+  "description": "EduFlow School Management System for Ugandan Primary and Secondary Schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

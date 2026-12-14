@@ -1,0 +1,6 @@
+{
+  "name": "MORD School Management System",
+  "description": "Comprehensive school management system with advanced analytics, timetables, fee tracking, and role-based portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
