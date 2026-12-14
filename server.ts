@@ -76,7 +76,7 @@ async function startServer() {
     try {
       const ai = new GoogleGenAI({
         apiKey,
-        httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+        httpOptions: { headers: { 'User-Agent': 'MORD-School-Management-System' } },
       });
 
       const response = await ai.models.generateContent({
