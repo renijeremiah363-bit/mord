@@ -15,3 +15,9 @@ A school administration app for managing academics, attendance, finance, staff, 
    ```sh
    npm run dev
    ```
+
+## Build
+
+```sh
+npm run build
+```
